@@ -29,3 +29,24 @@ d.	Used concepts of functions and constructors to create hospital database manag
 ## **Approaches**
 We used class, constructor, inheritance, multiple inheritance and object-oriented concepts in order to implement the hospital management systems and using beautifulsoup library we downloaded and parsed the web page and stored in the table
 
+## **Workflow**
+                                                         QUESTION-1                                      
+
+We created the character array to store the character string from the input we gave in and it parses one letter by letter and stores it finally in the count variable and we displayed the string[index] and we displayed the non-repeated Character.
+
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/1-code.JPG)
+
+                                                           OUTPUT
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/1-output.JPG)
+
+
+                                                         Question 2
+
+We took the two files and and read those files in to the new variable file1 and file2  and we split them and convert into the lower case and open it through write access and using looping constructs we check the files and whether they are present in one another and remove one from another.
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/2-code.JPG)
+
+
+
