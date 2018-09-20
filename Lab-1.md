@@ -72,3 +72,10 @@ In this question we created Hospital class, doctor class, patient class and cler
 ![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/4-2%20code.JPG)
 
 ![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/4-3%20code.JPG)
+
+                                                            OUTPUT
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/4-1%20output.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/4-2%20output.JPG)
+
