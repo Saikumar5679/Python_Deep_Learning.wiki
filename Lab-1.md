@@ -62,3 +62,13 @@ In this program we considered two lists who are attending the python class and w
                                                            OUTPUT
 
 ![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/2-code.JPG)
+
+                                                        QUESTION-4
+
+In this question we created Hospital class, doctor class, patient class and clerk class, book class, using the inheritance and multiple inheritance concepts we mapped the parameters and finally we defined the list and append the objects by creating instances of all the classes.
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/4-1%20code.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/4-2%20code.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/4-3%20code.JPG)
