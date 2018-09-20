@@ -20,10 +20,13 @@
 * Download and the parsing the webpage and storing the webpage in the table
 
 ## **Objectives**
-a.	We tend to apply dictionaries, arrays, iterations in strings to find the non-repeated character in the string.
-b.	We checked how to use split function and reading and looping to remove the content in file 1 which is inside file2.
-c.	Applied asymmetric difference between two sets to get the new list of students in one class
-d.	Used concepts of functions and constructors to create hospital database management system.
+1. We tend to apply dictionaries, arrays, iterations in strings to find the non-repeated character in the string.
+
+2. We checked how to use split function and reading and looping to remove the content in file 1 which is inside file2.
+
+3. Applied asymmetric difference between two sets to get the new list of students in one class
+
+4. Used concepts of functions and constructors to create hospital database management system.
 
 
 ## **Approaches**
