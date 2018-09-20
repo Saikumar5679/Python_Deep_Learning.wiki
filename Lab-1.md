@@ -79,3 +79,22 @@ In this question we created Hospital class, doctor class, patient class and cler
 
 ![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/4-2%20output.JPG)
 
+
+                                                           QUESTION-5
+
+In this question we imported the url using request library and assign a link to the variable and open the link and using the parser we parsed the page in the wiki page and stored in the table by looping all the elements in the tr and td  tags.
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/5-code.JPG)
+
+                                                             OUTPUT
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/5-output.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/5-2-output.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/5-3-output.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_1/Documentation/5-4-output.JPG)
+
+
+
