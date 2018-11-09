@@ -13,28 +13,25 @@
 
 ## **Introduction**
 	
-* Searching a dataset and plotting categories available in the dataset
-* Programming a code to implement support vector machine using svc with rbf kernel.
-* Reading the input file and applying some functions like lemmatization and bigrams and calculating word frequency and repeated bigrams in the file.
-* Noticing the changes in the k nearest neighbour algorithm by changing the k values.
+* Implement the **Linear Regression** with any data set of our choice. And show the graph in tensor board, and plotting the loss   
+
+* Implement the **Logistic Regression** with any data set of our choice. And printing the score and accuracy.   
 
 ## **Objectives**
-1. We tend to apply packages like matplotlib and load iris dataset and data science libraries like scikit learn package.
+1. We tend to apply packages like matplotlib and load debitcard dataset and data science libraries like scikit learn package.
 
-2. We focus on checking and using gamma function and importing svc function.
+2. We focus on checking and using activation functions and optimizers.. 
 
-3. Reading the file using input function and using concepts like lemmatization and bigrams and word frequency and finally summarization of the file is done. 
-
-4. We load the dataset and using kneighbour classifier in that library  and. the range is determined 2 times in order to notice the changes
+3. Use different optimizers functions like tanh, selu, relu.
 
 
 ## **Approaches**
-We used many libraries like matplotlib, sklearn, metrics, nltk, bigrams, svm, GaussianNB to predict the accuracy for the k values, and to visualize the dataset , nltk to call lemmatizer, stemmer, and bigram functions.
+* We used many libraries like matplotlib, keras and visualization functions, optimizers activation functions and subjecting the data into test data , training data and subjecting them by using various methods in them.
 
 ## **Workflow**
                                                        QUESTION-1                                      
 
-We imported all the package libraries and loaded the dateset and assigned the values to the variables, and we also assigned the training and the test data and then we called the gaussianNB function with the kneighbour classifier to predict the model and visualize them
+We imported all the package libraries and loaded the dateset and assigned the values to the variables, and we also assigned the training and the test data and then we called the different functions and optimizers and visualized them
 
 
 ![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/1..JPG)
