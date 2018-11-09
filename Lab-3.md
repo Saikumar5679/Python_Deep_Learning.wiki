@@ -34,21 +34,44 @@
 We imported all the package libraries and loaded the dateset and assigned the values to the variables, and we also assigned the training and the test data and then we called the different functions and optimizers and visualized them
 
 
-![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/1..JPG)
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/linear-1.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/linear-2.JPG)
+
+
+
 
                                                            OUTPUT
 
-![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/1-output.JPG)
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/linear-op-1.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/linear-op-2.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/linear-op-3.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/linear-op-4.JPG)
 
 
                                                          QUESTION-2
-We loaded the scikit learn package to call the svc functions and selection models and test and training splits and also the data sets and we called the lmodel, rmodel and also the rbf kernel and gamma value to predict the accuracy and also the if need the plot can be done. 
+We loaded the epochs one by one until they are 20 and we divided them into the train and test sets and used different activation functions and optimizers  like adam, rmsprop, selu and relu and obtained the below outputs. 
 
-![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/2..JPG)
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/log-1.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/log-2.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/log-3.JPG)
 
                                                            OUTPUT
 
-![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/2-output.JPG)
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/log-op-1.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/log-op-2.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/log-op-3.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/log-op-4.JPG)
+
+![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_3/Documentation/log-op-5.JPG)
 
 
 
