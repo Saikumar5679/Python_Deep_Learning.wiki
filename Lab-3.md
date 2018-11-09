@@ -54,34 +54,6 @@ We loaded the scikit learn package to call the svc functions and selection model
 ![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/2-output.JPG)
 
 
-                                                         QUESTION-3
-
-In this program we called the open function on the input file and also the usage of nltk package to call the lemmatizer, stemmer, bigrams to determine the output on the given input file.
-
-![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/3..JPG)
-
-                                                           OUTPUT
-
-![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/3-output.JPG)
-
-
-![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/3-1output.JPG)
-
-                                                        QUESTION-4
-
-In this question k nearest neighbour classifier is used on the loaded dataset and also the training and test set on the variables and the accuracy is found twice depending on the k range values .
-
-![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/4..JPG)
-
-
-
-                                                            OUTPUT
-
-![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/4-1output.JPG)
-
-![](https://github.com/Saikumar5679/Python_Deep_Learning/blob/master/Python_LAB_ASSIGNMENT_2/Documentation/4-2%20output.JPG)
-
-
 
 
 
