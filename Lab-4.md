@@ -9,7 +9,7 @@
 
 **NAME 2: T.V.S.Sai Ram**
 
-**PARTNER'S WIKI:** [LINK](https://github.com/sairamtorlikonda/python_deeplearning/wiki/python-lab_4)
+**PARTNER'S WIKI:** [LINK](https://github.com/sairamtorlikonda/python_deeplearning/wiki/LAB_4)
 
 ## **Introduction**
 	
