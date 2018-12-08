@@ -1,7 +1,7 @@
 # Welcome to Lab-4
 **TEAM ID :11**
 
-**GOOGLE DRIVE 🔗 :[LINK](https://drive.google.com/file/d/1hKfTetz88s3y5jIhbVwaNJxOcR-wua-U/view?usp=sharing)**
+**GOOGLE DRIVE 🔗 :[LINK](https://drive.google.com/open?id=1cG0LzFAclUK5EtLF1N7tW5LT3zMeilRq)**
 
 **NAME 1: K.N.V.Saiindra Kumar**
 
